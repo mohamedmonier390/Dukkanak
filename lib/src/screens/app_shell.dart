@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import 'dashboard_screen.dart';
 import 'placeholder_screen.dart';
+import 'products_screen.dart';
 
 class AppShell extends StatefulWidget {
   const AppShell({super.key});
@@ -26,11 +27,7 @@ class _AppShellState extends State<AppShell> {
       case 0:
         return const DashboardScreen();
       case 1:
-        return const PlaceholderScreen(
-          title: 'الأصناف والمخزون',
-          subtitle: 'إدارة الأصناف والباركود والأسعار وحد إعادة الطلب.',
-          icon: Icons.inventory_2_outlined,
-        );
+        return const ProductsScreen();
       case 2:
         return const PlaceholderScreen(
           title: 'المبيعات',
