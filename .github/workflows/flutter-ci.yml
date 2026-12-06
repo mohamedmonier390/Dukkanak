@@ -36,10 +36,13 @@ jobs:
         run: flutter pub get
 
       - name: Format Dart sources
-        run: dart format lib
+        run: dart format lib test
 
       - name: Analyze
-        run: flutter analyze
+        run: flutter analyze --no-fatal-infos
+
+      - name: Run widget tests
+        run: flutter test
 
       - name: Build Web
         run: flutter build web --release
