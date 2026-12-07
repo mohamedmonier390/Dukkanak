@@ -35,9 +35,9 @@ class _AppShellState extends State<AppShell> {
         return const DocumentsScreen(isSale: false);
       case 4:
         return const PlaceholderScreen(
-          title: 'المشتريات',
-          subtitle: 'فواتير الموردين والاستلام والمدفوعات.',
-          icon: Icons.shopping_bag_outlined,
+          title: 'الإعدادات',
+          subtitle: 'إعدادات المحل والنسخ الاحتياطي والمزامنة.',
+          icon: Icons.settings_outlined,
         );
       default:
         return const PlaceholderScreen(
