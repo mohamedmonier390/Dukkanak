@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import 'dashboard_screen.dart';
 import 'placeholder_screen.dart';
 import 'products_screen.dart';
+import 'documents_screen.dart';
 
 class AppShell extends StatefulWidget {
   const AppShell({super.key});
@@ -29,12 +30,10 @@ class _AppShellState extends State<AppShell> {
       case 1:
         return const ProductsScreen();
       case 2:
-        return const PlaceholderScreen(
-          title: 'المبيعات',
-          subtitle: 'شاشة البيع والفواتير والمرتجعات.',
-          icon: Icons.point_of_sale_outlined,
-        );
+        return const DocumentsScreen(isSale: true);
       case 3:
+        return const DocumentsScreen(isSale: false);
+      case 4:
         return const PlaceholderScreen(
           title: 'المشتريات',
           subtitle: 'فواتير الموردين والاستلام والمدفوعات.',
@@ -43,7 +42,7 @@ class _AppShellState extends State<AppShell> {
       default:
         return const PlaceholderScreen(
           title: 'الإعدادات',
-          subtitle: 'بيانات المحل والمستخدمون والمزامنة والاشتراك.',
+          subtitle: 'إعدادات المحل والنسخ الاحتياطي والمزامنة.',
           icon: Icons.settings_outlined,
         );
     }
